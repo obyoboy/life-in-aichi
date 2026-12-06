@@ -1,0 +1,104 @@
+{
+  "crawl_date": "2026-12-06",
+  "crawl_time": "2026-12-06T17:24:31.218699",
+  "tier": "daily",
+  "sources_total": 60,
+  "sources_crawled": 60,
+  "sources_skipped": 0,
+  "sources_failed": 0,
+  "candidates": [],
+  "updated": [
+    {
+      "url": "https://www.city.ichinomiya.aichi.jp/",
+      "source": "一宮市",
+      "source_id": "ichinomiya",
+      "category": "",
+      "status": "updated",
+      "title": "一宮市",
+      "detected_keywords": [
+        "補助"
+      ],
+      "content_hash": "e16ff8eb9f49c4b2",
+      "previous_hash": "a61e558df4226165",
+      "diff_summary": "Content changed since 2026-12-05"
+    },
+    {
+      "url": "https://www.town.aichi-togo.lg.jp/",
+      "source": "東郷町",
+      "source_id": "togo",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム／東郷町",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "7622927bc1eba880",
+      "previous_hash": "9c5ed1e4b48f5a57",
+      "diff_summary": "Content changed since 2026-12-05"
+    },
+    {
+      "url": "https://www.city.obu.aichi.jp/",
+      "source": "大府市",
+      "source_id": "obu",
+      "category": "",
+      "status": "updated",
+      "title": "大府市公式ウェブサイト",
+      "detected_keywords": [
+        "助成",
+        "補助",
+        "支援"
+      ],
+      "content_hash": "5b85a39d9b9e3c69",
+      "previous_hash": "b852dbbf8c4d48b0",
+      "diff_summary": "Content changed since 2026-12-05"
+    },
+    {
+      "url": "https://www.town.agui.lg.jp/",
+      "source": "阿久比町",
+      "source_id": "agui",
+      "category": "",
+      "status": "updated",
+      "title": "阿久比町",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "0831f57077c0a92f",
+      "previous_hash": "69fbe063bad8a6fe",
+      "diff_summary": "Content changed since 2026-12-05"
+    },
+    {
+      "url": "https://www.city.toyohashi.lg.jp/",
+      "source": "豊橋市",
+      "source_id": "toyohashi",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム/豊橋市",
+      "detected_keywords": [
+        "補助",
+        "支援",
+        "support",
+        "foreign"
+      ],
+      "content_hash": "fda50ee52bcc2949",
+      "previous_hash": "32366f34db1b21cd",
+      "diff_summary": "Content changed since 2026-12-05"
+    },
+    {
+      "url": "https://www.city.tahara.aichi.jp/",
+      "source": "田原市",
+      "source_id": "tahara",
+      "category": "",
+      "status": "updated",
+      "title": "田原市ホームページ",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "6f988aac9207c15f",
+      "previous_hash": "e80c1361a86b056c",
+      "diff_summary": "Content changed since 2026-12-05"
+    }
+  ]
+}
