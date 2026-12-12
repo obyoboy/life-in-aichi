@@ -1,0 +1,44 @@
+{
+  "crawl_date": "2026-12-13",
+  "crawl_time": "2026-12-13T00:13:32.617789",
+  "tier": "daily",
+  "sources_total": 60,
+  "sources_crawled": 60,
+  "sources_skipped": 0,
+  "sources_failed": 0,
+  "candidates": [],
+  "updated": [
+    {
+      "url": "https://www.city.tokoname.aichi.jp/",
+      "source": "常滑市",
+      "source_id": "tokoname",
+      "category": "",
+      "status": "updated",
+      "title": "常滑市",
+      "detected_keywords": [
+        "補助"
+      ],
+      "content_hash": "3a18b663ab2e2734",
+      "previous_hash": "2291fdad4f0d20ce",
+      "diff_summary": "Content changed since 2026-12-12"
+    },
+    {
+      "url": "https://www.town.shitara.lg.jp/",
+      "source": "設楽町",
+      "source_id": "shitara",
+      "category": "",
+      "status": "updated",
+      "title": "設楽町公式ホームページ トップページ",
+      "detected_keywords": [
+        "助成",
+        "手当",
+        "補助",
+        "外国人",
+        "foreign"
+      ],
+      "content_hash": "9f152e04bfdad28c",
+      "previous_hash": "9191190dc42014a1",
+      "diff_summary": "Content changed since 2026-12-12"
+    }
+  ]
+}
