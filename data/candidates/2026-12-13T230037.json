@@ -1,0 +1,72 @@
+{
+  "crawl_date": "2026-12-13",
+  "crawl_time": "2026-12-13T23:00:37.336302",
+  "tier": "daily",
+  "sources_total": 60,
+  "sources_crawled": 60,
+  "sources_skipped": 0,
+  "sources_failed": 0,
+  "candidates": [],
+  "updated": [
+    {
+      "url": "https://www.city.inazawa.aichi.jp/",
+      "source": "稲沢市",
+      "source_id": "inazawa",
+      "category": "",
+      "status": "updated",
+      "title": "稲沢市",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "5986702ee77ca2f1",
+      "previous_hash": "d2d4ff79b440ed92",
+      "diff_summary": "Content changed since 2026-12-13"
+    },
+    {
+      "url": "https://www.city.yatomi.lg.jp/",
+      "source": "弥富市",
+      "source_id": "yatomi",
+      "category": "",
+      "status": "updated",
+      "title": "弥富市公式ホームページ",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "fd22f1e4ac8f0176",
+      "previous_hash": "b3d4810d9576ae40",
+      "diff_summary": "Content changed since 2026-12-13"
+    },
+    {
+      "url": "https://www.city.obu.aichi.jp/",
+      "source": "大府市",
+      "source_id": "obu",
+      "category": "",
+      "status": "updated",
+      "title": "大府市公式ウェブサイト",
+      "detected_keywords": [
+        "助成",
+        "補助",
+        "支援"
+      ],
+      "content_hash": "43b8922dd0213d9e",
+      "previous_hash": "91b2bac3fc3c04ee",
+      "diff_summary": "Content changed since 2026-12-13"
+    },
+    {
+      "url": "https://www.city.tahara.aichi.jp/",
+      "source": "田原市",
+      "source_id": "tahara",
+      "category": "",
+      "status": "updated",
+      "title": "田原市ホームページ",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "80eb79a37a07a7c1",
+      "previous_hash": "a49e838440d2c4ca",
+      "diff_summary": "Content changed since 2026-12-13"
+    }
+  ]
+}
