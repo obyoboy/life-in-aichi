@@ -1,0 +1,523 @@
+{
+  "crawl_date": "2026-12-24",
+  "crawl_time": "2026-12-24T15:57:02.851058",
+  "tier": "daily",
+  "sources_total": 60,
+  "sources_crawled": 60,
+  "sources_skipped": 0,
+  "sources_failed": 0,
+  "candidates": [],
+  "updated": [
+    {
+      "url": "https://www.city.nagoya.jp/",
+      "source": "名古屋市",
+      "source_id": "nagoya",
+      "category": "",
+      "status": "updated",
+      "title": "名古屋市公式ウェブサイト",
+      "detected_keywords": [
+        "給付",
+        "助成",
+        "手当",
+        "支援"
+      ],
+      "content_hash": "ca01bd1cd5d58624",
+      "previous_hash": "4e5ec8178e5f7d05",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.ichinomiya.aichi.jp/",
+      "source": "一宮市",
+      "source_id": "ichinomiya",
+      "category": "",
+      "status": "updated",
+      "title": "一宮市",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "5717055224c59657",
+      "previous_hash": "942add8878999e69",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.seto.aichi.jp/",
+      "source": "瀬戸市",
+      "source_id": "seto",
+      "category": "",
+      "status": "updated",
+      "title": "瀬戸市",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "4d422ffe934ee10f",
+      "previous_hash": "efe44352611eb82f",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.inuyama.aichi.jp/",
+      "source": "犬山市",
+      "source_id": "inuyama",
+      "category": "",
+      "status": "updated",
+      "title": "犬山市",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "2bcb974b419c409c",
+      "previous_hash": "a8f61c064ebd8bb3",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.konan.lg.jp/",
+      "source": "江南市",
+      "source_id": "konan",
+      "category": "",
+      "status": "updated",
+      "title": "江南市公式ホームページ",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "73eff51732617292",
+      "previous_hash": "396b18d6832256ec",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.toyoake.lg.jp/",
+      "source": "豊明市",
+      "source_id": "toyoake",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム/豊明市",
+      "detected_keywords": [
+        "補助",
+        "支援",
+        "foreign"
+      ],
+      "content_hash": "8a576c63d96143be",
+      "previous_hash": "fd5c98eac371907f",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.kitanagoya.lg.jp/",
+      "source": "北名古屋市",
+      "source_id": "kitanagoya",
+      "category": "",
+      "status": "updated",
+      "title": "北名古屋市公式ウェブサイト",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "dd3005dd1d5f1d21",
+      "previous_hash": "1d9e4c7c5a7c7435",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.aichi-togo.lg.jp/",
+      "source": "東郷町",
+      "source_id": "togo",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム／東郷町",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "5fd5edb5d26bc24e",
+      "previous_hash": "5809d5a3f163b4a3",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.toyoyama.lg.jp/",
+      "source": "豊山町",
+      "source_id": "toyoyama",
+      "category": "",
+      "status": "updated",
+      "title": "豊山町公式ウェブサイト",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "6c170acc740745e9",
+      "previous_hash": "6a390e4308db371a",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.fuso.lg.jp/",
+      "source": "扶桑町",
+      "source_id": "fuso",
+      "category": "",
+      "status": "updated",
+      "title": "扶桑町公式ホームページ",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "0743e11d70fe6dbb",
+      "previous_hash": "dec7418a0e596c45",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.tsushima.lg.jp/",
+      "source": "津島市",
+      "source_id": "tsushima",
+      "category": "",
+      "status": "updated",
+      "title": "津島市ホームページ",
+      "detected_keywords": [
+        "補助"
+      ],
+      "content_hash": "9bb71b565c3637cb",
+      "previous_hash": "28a16768d28482b8",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.yatomi.lg.jp/",
+      "source": "弥富市",
+      "source_id": "yatomi",
+      "category": "",
+      "status": "updated",
+      "title": "弥富市公式ホームページ",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "040ebe292a2d911c",
+      "previous_hash": "69c0136d0dbaf327",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.ama.aichi.jp/",
+      "source": "あま市",
+      "source_id": "ama",
+      "category": "",
+      "status": "updated",
+      "title": "あま市公式ウェブサイト｜ともに想い　ともに創る　ずっと大好きなまち　あま",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "226b3889191e0a18",
+      "previous_hash": "8b7f58de832dd345",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.oharu.aichi.jp/",
+      "source": "大治町",
+      "source_id": "oharu",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム/大治町",
+      "detected_keywords": [
+        "助成",
+        "補助"
+      ],
+      "content_hash": "95dc94f6d8fe8e93",
+      "previous_hash": "f73f2b3ab5a55272",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.kanie.aichi.jp/",
+      "source": "蟹江町",
+      "source_id": "kanie",
+      "category": "",
+      "status": "updated",
+      "title": "愛知県蟹江町公式ホームページ トップページ",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "9c740a4424fb671f",
+      "previous_hash": "fb4f8cf2a0534e1c",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.tokoname.aichi.jp/",
+      "source": "常滑市",
+      "source_id": "tokoname",
+      "category": "",
+      "status": "updated",
+      "title": "常滑市",
+      "detected_keywords": [
+        "助成",
+        "補助",
+        "支援"
+      ],
+      "content_hash": "4279f88b913b6d3e",
+      "previous_hash": "7f877a6bc61bc384",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.obu.aichi.jp/",
+      "source": "大府市",
+      "source_id": "obu",
+      "category": "",
+      "status": "updated",
+      "title": "大府市公式ウェブサイト",
+      "detected_keywords": [
+        "助成",
+        "補助",
+        "支援"
+      ],
+      "content_hash": "bdca71f439addbd2",
+      "previous_hash": "fbb02d03e552ccd1",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.chita.lg.jp/",
+      "source": "知多市",
+      "source_id": "chita",
+      "category": "",
+      "status": "updated",
+      "title": "知多市",
+      "detected_keywords": [
+        "補助"
+      ],
+      "content_hash": "037ac37be64fef6e",
+      "previous_hash": "f1569826a00d94f2",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.agui.lg.jp/",
+      "source": "阿久比町",
+      "source_id": "agui",
+      "category": "",
+      "status": "updated",
+      "title": "阿久比町",
+      "detected_keywords": [
+        "補助"
+      ],
+      "content_hash": "b7b82672965e9927",
+      "previous_hash": "6ced87e5a5f28244",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.minamichita.lg.jp/",
+      "source": "南知多町",
+      "source_id": "minamichita",
+      "category": "",
+      "status": "updated",
+      "title": "南知多町公式ウェブサイト",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "e6bcfeffee209499",
+      "previous_hash": "41fba415e425b9e0",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.aichi-mihama.lg.jp/",
+      "source": "美浜町",
+      "source_id": "mihama",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム／愛知県美浜町",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "3a098a452b442a45",
+      "previous_hash": "f77119b574ba665e",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.taketoyo.lg.jp/",
+      "source": "武豊町",
+      "source_id": "taketoyo",
+      "category": "",
+      "status": "updated",
+      "title": "武豊町公式ホームページ",
+      "detected_keywords": [
+        "給付",
+        "助成",
+        "手当",
+        "補助",
+        "支援",
+        "減免"
+      ],
+      "content_hash": "59a965d18d7e8f8c",
+      "previous_hash": "20c9aae17c1ebcb0",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.toyota.aichi.jp/",
+      "source": "豊田市",
+      "source_id": "toyota",
+      "category": "",
+      "status": "updated",
+      "title": "豊田市公式ホームページ",
+      "detected_keywords": [
+        "補助",
+        "支援",
+        "外国人"
+      ],
+      "content_hash": "34ec2082ea70a372",
+      "previous_hash": "c8f721c0ef880040",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.anjo.aichi.jp/",
+      "source": "安城市",
+      "source_id": "anjo",
+      "category": "",
+      "status": "updated",
+      "title": "安城市／ホーム",
+      "detected_keywords": [
+        "多文化"
+      ],
+      "content_hash": "e10a77a3cb8c4930",
+      "previous_hash": "5c135fb6e28e408c",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.nishio.aichi.jp/",
+      "source": "西尾市",
+      "source_id": "nishio",
+      "category": "",
+      "status": "updated",
+      "title": "西尾市公式ウェブサイト",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "f63bdd2bafa4d41c",
+      "previous_hash": "4b92194810a2f7a9",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.takahama.lg.jp/",
+      "source": "高浜市",
+      "source_id": "takahama",
+      "category": "",
+      "status": "updated",
+      "title": "高浜市ホームページ トップページ",
+      "detected_keywords": [
+        "外国人",
+        "foreign"
+      ],
+      "content_hash": "50ba17d21c8ac5d5",
+      "previous_hash": "2a07a6bd453730b4",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.aichi-miyoshi.lg.jp/",
+      "source": "みよし市",
+      "source_id": "miyoshi",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム／みよし市",
+      "detected_keywords": [
+        "支援",
+        "外国人"
+      ],
+      "content_hash": "729c7da9e1813a73",
+      "previous_hash": "0fb702f4d2068fd9",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.kota.lg.jp/",
+      "source": "幸田町",
+      "source_id": "kota",
+      "category": "",
+      "status": "updated",
+      "title": "幸田町公式ホームページ ホーム",
+      "detected_keywords": [
+        "foreign"
+      ],
+      "content_hash": "4c8eea5a7d751c48",
+      "previous_hash": "cfdc78d6f64ce119",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.gamagori.lg.jp/",
+      "source": "蒲郡市",
+      "source_id": "gamagori",
+      "category": "",
+      "status": "updated",
+      "title": "愛知県蒲郡市公式ホームページ ホーム",
+      "detected_keywords": [
+        "補助",
+        "foreign"
+      ],
+      "content_hash": "c21eab31c6e84816",
+      "previous_hash": "8f400ab2451d978e",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.shinshiro.lg.jp/",
+      "source": "新城市",
+      "source_id": "shinshiro",
+      "category": "",
+      "status": "updated",
+      "title": "新城市ホームページ",
+      "detected_keywords": [
+        "助成",
+        "補助"
+      ],
+      "content_hash": "fd464aaa605954a6",
+      "previous_hash": "d7a501ccb8b27bba",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.city.tahara.aichi.jp/",
+      "source": "田原市",
+      "source_id": "tahara",
+      "category": "",
+      "status": "updated",
+      "title": "田原市ホームページ",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "4ed69f41b397476a",
+      "previous_hash": "31d1952e033f1a21",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.shitara.lg.jp/",
+      "source": "設楽町",
+      "source_id": "shitara",
+      "category": "",
+      "status": "updated",
+      "title": "設楽町公式ホームページ トップページ",
+      "detected_keywords": [
+        "助成",
+        "手当",
+        "補助",
+        "外国人",
+        "foreign"
+      ],
+      "content_hash": "b1cd30f675fd05ef",
+      "previous_hash": "7d00491e76ef3878",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.town.toei.aichi.jp/",
+      "source": "東栄町",
+      "source_id": "toei",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム/東栄町",
+      "detected_keywords": [
+        "補助",
+        "支援",
+        "foreign"
+      ],
+      "content_hash": "8ace8e3a0a331454",
+      "previous_hash": "8881444d8e17f7d5",
+      "diff_summary": "Content changed since 2026-12-23"
+    },
+    {
+      "url": "https://www.pref.aichi.jp/life/3/",
+      "source": "愛知県 健康・福祉",
+      "source_id": "aichi-pref-kenko",
+      "category": "",
+      "status": "updated",
+      "title": "健康・福祉 - 愛知県",
+      "detected_keywords": [
+        "給付",
+        "助成",
+        "補助",
+        "支援"
+      ],
+      "content_hash": "892fb2c9113cdbe7",
+      "previous_hash": "c5c66bc86914efeb",
+      "diff_summary": "Content changed since 2026-12-23"
+    }
+  ]
+}
