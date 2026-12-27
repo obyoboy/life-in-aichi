@@ -1,0 +1,232 @@
+{
+  "crawl_date": "2026-12-27",
+  "crawl_time": "2026-12-27T16:34:33.555601",
+  "tier": "weekly",
+  "sources_total": 10,
+  "sources_crawled": 10,
+  "sources_skipped": 0,
+  "sources_failed": 0,
+  "candidates": [
+    {
+      "url": "https://www.city.toyohashi.lg.jp/item/127190.htm",
+      "source": "豊橋市",
+      "source_id": "toyohashi",
+      "category": "",
+      "status": "new",
+      "title": "ご当地カレーグランプリで2度目の優勝を果たした「飛騨路」が市長を表敬訪問しました/豊橋市",
+      "detected_keywords": [
+        "補助",
+        "support"
+      ],
+      "content_hash": "4cf90ed799aabd1f"
+    }
+  ],
+  "updated": [
+    {
+      "url": "https://www.city.nagoya.jp/index.html",
+      "source": "名古屋市",
+      "source_id": "nagoya",
+      "category": "",
+      "status": "updated",
+      "title": "名古屋市公式ウェブサイト",
+      "detected_keywords": [
+        "給付",
+        "助成",
+        "手当",
+        "支援"
+      ],
+      "content_hash": "35d0e3ba5afc2c90",
+      "previous_hash": "068abe5b63b59b4a",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.city.obu.aichi.jp/shisei/toukei_data/toukei/1003733.html",
+      "source": "大府市",
+      "source_id": "obu",
+      "category": "",
+      "status": "updated",
+      "title": "最新人口および世帯数（毎月更新）｜大府市",
+      "detected_keywords": [
+        "外国人"
+      ],
+      "content_hash": "265d65cbca3c2e45",
+      "previous_hash": "ac58ce4600fe70c8",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.city.toyota.aichi.jp/index.html",
+      "source": "豊田市",
+      "source_id": "toyota",
+      "category": "",
+      "status": "updated",
+      "title": "豊田市公式ホームページ",
+      "detected_keywords": [
+        "補助",
+        "支援",
+        "外国人"
+      ],
+      "content_hash": "7fb497c8176030a0",
+      "previous_hash": "89735663f8445404",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.city.toyohashi.lg.jp/63950.htm",
+      "source": "豊橋市",
+      "source_id": "toyohashi",
+      "category": "",
+      "status": "updated",
+      "title": "2026年12月/豊橋市",
+      "detected_keywords": [
+        "補助",
+        "support"
+      ],
+      "content_hash": "377daf42ecb3a2b4",
+      "previous_hash": "99d61a11e5ea8e08",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.city.toyohashi.lg.jp/item/122001.htm",
+      "source": "豊橋市",
+      "source_id": "toyohashi",
+      "category": "",
+      "status": "updated",
+      "title": "本市の物価高騰対策/豊橋市",
+      "detected_keywords": [
+        "助成",
+        "補助",
+        "支援",
+        "免除",
+        "support"
+      ],
+      "content_hash": "c90ebe7e6e2ea37b",
+      "previous_hash": "6ab443276b6100e9",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/",
+      "source": "厚生労働省 健康・医療",
+      "source_id": "mhlw",
+      "category": "",
+      "status": "updated",
+      "title": "医療 ｜厚生労働省",
+      "detected_keywords": [
+        "給付",
+        "補助",
+        "支援",
+        "外国人"
+      ],
+      "content_hash": "5e8be3b16fd70744",
+      "previous_hash": "5de54f23271f3c06",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/index.html",
+      "source": "厚生労働省 健康・医療",
+      "source_id": "mhlw",
+      "category": "",
+      "status": "updated",
+      "title": "医療 ｜厚生労働省",
+      "detected_keywords": [
+        "給付",
+        "補助",
+        "支援",
+        "外国人"
+      ],
+      "content_hash": "5e8be3b16fd70744",
+      "previous_hash": "5de54f23271f3c06",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/",
+      "source": "厚生労働省 健康・医療",
+      "source_id": "mhlw",
+      "category": "",
+      "status": "updated",
+      "title": "医療保険 ｜厚生労働省",
+      "detected_keywords": [
+        "給付",
+        "助成",
+        "手当",
+        "一時金"
+      ],
+      "content_hash": "1162c4dc73ba7f44",
+      "previous_hash": "195c9d4bf326f5c8",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/index.html",
+      "source": "厚生労働省 健康・医療",
+      "source_id": "mhlw",
+      "category": "",
+      "status": "updated",
+      "title": "医療保険 ｜厚生労働省",
+      "detected_keywords": [
+        "給付",
+        "助成",
+        "手当",
+        "一時金"
+      ],
+      "content_hash": "1162c4dc73ba7f44",
+      "previous_hash": "195c9d4bf326f5c8",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/",
+      "source": "厚生労働省 健康・医療",
+      "source_id": "mhlw",
+      "category": "",
+      "status": "updated",
+      "title": "医薬品・医療機器 ｜厚生労働省",
+      "detected_keywords": [
+        "給付",
+        "支援"
+      ],
+      "content_hash": "3f0fefd089f4adcb",
+      "previous_hash": "a7a78c7a209cb7c1",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/index.html",
+      "source": "厚生労働省 健康・医療",
+      "source_id": "mhlw",
+      "category": "",
+      "status": "updated",
+      "title": "医薬品・医療機器 ｜厚生労働省",
+      "detected_keywords": [
+        "給付",
+        "支援"
+      ],
+      "content_hash": "3f0fefd089f4adcb",
+      "previous_hash": "a7a78c7a209cb7c1",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/",
+      "source": "厚生労働省 健康・医療",
+      "source_id": "mhlw",
+      "category": "",
+      "status": "updated",
+      "title": "食品 ｜厚生労働省",
+      "detected_keywords": [
+        "補助"
+      ],
+      "content_hash": "095e2a232de170a4",
+      "previous_hash": "ed383c00fd63fb9d",
+      "diff_summary": "Content changed since 2026-12-20"
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/index.html",
+      "source": "厚生労働省 健康・医療",
+      "source_id": "mhlw",
+      "category": "",
+      "status": "updated",
+      "title": "食品 ｜厚生労働省",
+      "detected_keywords": [
+        "補助"
+      ],
+      "content_hash": "095e2a232de170a4",
+      "previous_hash": "ed383c00fd63fb9d",
+      "diff_summary": "Content changed since 2026-12-20"
+    }
+  ]
+}
