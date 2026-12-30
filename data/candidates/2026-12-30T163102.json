@@ -1,0 +1,118 @@
+{
+  "crawl_date": "2026-12-30",
+  "crawl_time": "2026-12-30T16:31:02.141729",
+  "tier": "daily",
+  "sources_total": 60,
+  "sources_crawled": 60,
+  "sources_skipped": 0,
+  "sources_failed": 0,
+  "candidates": [],
+  "updated": [
+    {
+      "url": "https://www.city.nagoya.jp/",
+      "source": "名古屋市",
+      "source_id": "nagoya",
+      "category": "",
+      "status": "updated",
+      "title": "名古屋市公式ウェブサイト",
+      "detected_keywords": [
+        "給付",
+        "助成",
+        "手当",
+        "支援"
+      ],
+      "content_hash": "049239a2f1ebea80",
+      "previous_hash": "5e155d299609cd35",
+      "diff_summary": "Content changed since 2026-12-29"
+    },
+    {
+      "url": "https://www.city.aisai.lg.jp/",
+      "source": "愛西市",
+      "source_id": "aisai",
+      "category": "",
+      "status": "updated",
+      "title": "愛西市",
+      "detected_keywords": [
+        "補助",
+        "免除"
+      ],
+      "content_hash": "17eaefb52274bbc3",
+      "previous_hash": "cd8069ec1de2bc66",
+      "diff_summary": "Content changed since 2026-12-29"
+    },
+    {
+      "url": "https://www.town.oharu.aichi.jp/",
+      "source": "大治町",
+      "source_id": "oharu",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム/大治町",
+      "detected_keywords": [
+        "助成",
+        "補助"
+      ],
+      "content_hash": "a51c6cec0c5e351f",
+      "previous_hash": "7d1b7c0608ff0348",
+      "diff_summary": "Content changed since 2026-12-29"
+    },
+    {
+      "url": "https://www.town.kanie.aichi.jp/",
+      "source": "蟹江町",
+      "source_id": "kanie",
+      "category": "",
+      "status": "updated",
+      "title": "愛知県蟹江町公式ホームページ トップページ",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "0ee1bb73571e1d47",
+      "previous_hash": "e8e1d0599d158b40",
+      "diff_summary": "Content changed since 2026-12-29"
+    },
+    {
+      "url": "https://www.city.obu.aichi.jp/",
+      "source": "大府市",
+      "source_id": "obu",
+      "category": "",
+      "status": "updated",
+      "title": "大府市公式ウェブサイト",
+      "detected_keywords": [
+        "助成",
+        "補助",
+        "支援"
+      ],
+      "content_hash": "e8c9aa5659592e75",
+      "previous_hash": "2bc884b3814f456b",
+      "diff_summary": "Content changed since 2026-12-29"
+    },
+    {
+      "url": "https://www.town.aichi-mihama.lg.jp/",
+      "source": "美浜町",
+      "source_id": "mihama",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム／愛知県美浜町",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "d718f0e343aafca8",
+      "previous_hash": "3a098a452b442a45",
+      "diff_summary": "Content changed since 2026-12-29"
+    },
+    {
+      "url": "https://www.city.tahara.aichi.jp/",
+      "source": "田原市",
+      "source_id": "tahara",
+      "category": "",
+      "status": "updated",
+      "title": "田原市ホームページ",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "8fc55b32ac7f385f",
+      "previous_hash": "3b77f6870baf98b3",
+      "diff_summary": "Content changed since 2026-12-29"
+    }
+  ]
+}
