@@ -1,0 +1,135 @@
+{
+  "crawl_date": "2026-12-31",
+  "crawl_time": "2026-12-31T16:34:54.405406",
+  "tier": "daily",
+  "sources_total": 60,
+  "sources_crawled": 60,
+  "sources_skipped": 0,
+  "sources_failed": 0,
+  "candidates": [],
+  "updated": [
+    {
+      "url": "https://www.city.ichinomiya.aichi.jp/",
+      "source": "一宮市",
+      "source_id": "ichinomiya",
+      "category": "",
+      "status": "updated",
+      "title": "一宮市",
+      "detected_keywords": [
+        "補助",
+        "支援"
+      ],
+      "content_hash": "a78d0f9a0d011fa2",
+      "previous_hash": "7851d798e64b2d66",
+      "diff_summary": "Content changed since 2026-12-30"
+    },
+    {
+      "url": "https://www.city.iwakura.aichi.jp/",
+      "source": "岩倉市",
+      "source_id": "iwakura",
+      "category": "",
+      "status": "updated",
+      "title": "岩倉市",
+      "detected_keywords": [
+        "補助"
+      ],
+      "content_hash": "c73b82c76f061c9b",
+      "previous_hash": "f97dc25f2efe73bf",
+      "diff_summary": "Content changed since 2026-12-30"
+    },
+    {
+      "url": "https://www.town.toyoyama.lg.jp/",
+      "source": "豊山町",
+      "source_id": "toyoyama",
+      "category": "",
+      "status": "updated",
+      "title": "豊山町公式ウェブサイト",
+      "detected_keywords": [
+        "補助"
+      ],
+      "content_hash": "75c8d12591a93057",
+      "previous_hash": "2b4b9f14c34827dd",
+      "diff_summary": "Content changed since 2026-12-30"
+    },
+    {
+      "url": "https://www.town.oguchi.lg.jp/",
+      "source": "大口町",
+      "source_id": "oguchi",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム/大口町",
+      "detected_keywords": [
+        "助成",
+        "支援",
+        "外国人",
+        "住民登録"
+      ],
+      "content_hash": "09111c7737c57a15",
+      "previous_hash": "a59e30ed187b02e0",
+      "diff_summary": "Content changed since 2026-12-30"
+    },
+    {
+      "url": "https://www.town.fuso.lg.jp/",
+      "source": "扶桑町",
+      "source_id": "fuso",
+      "category": "",
+      "status": "updated",
+      "title": "扶桑町公式ホームページ",
+      "detected_keywords": [
+        "助成",
+        "補助",
+        "支援"
+      ],
+      "content_hash": "f59791e19e4b1880",
+      "previous_hash": "2775638b50c919c6",
+      "diff_summary": "Content changed since 2026-12-30"
+    },
+    {
+      "url": "https://www.city.obu.aichi.jp/",
+      "source": "大府市",
+      "source_id": "obu",
+      "category": "",
+      "status": "updated",
+      "title": "大府市公式ウェブサイト",
+      "detected_keywords": [
+        "助成",
+        "補助",
+        "支援"
+      ],
+      "content_hash": "92e2923042d97fb3",
+      "previous_hash": "e8c9aa5659592e75",
+      "diff_summary": "Content changed since 2026-12-30"
+    },
+    {
+      "url": "https://www.city.toyohashi.lg.jp/",
+      "source": "豊橋市",
+      "source_id": "toyohashi",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム/豊橋市",
+      "detected_keywords": [
+        "補助",
+        "支援",
+        "support",
+        "foreign"
+      ],
+      "content_hash": "53f0ce9ade697f43",
+      "previous_hash": "5a4a599202051d32",
+      "diff_summary": "Content changed since 2026-12-30"
+    },
+    {
+      "url": "https://www.city.tahara.aichi.jp/",
+      "source": "田原市",
+      "source_id": "tahara",
+      "category": "",
+      "status": "updated",
+      "title": "田原市ホームページ",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "a6d533983bcf3216",
+      "previous_hash": "8fc55b32ac7f385f",
+      "diff_summary": "Content changed since 2026-12-30"
+    }
+  ]
+}
