@@ -1,0 +1,73 @@
+{
+  "crawl_date": "2027-01-02",
+  "crawl_time": "2027-01-02T16:23:48.445371",
+  "tier": "daily",
+  "sources_total": 60,
+  "sources_crawled": 60,
+  "sources_skipped": 0,
+  "sources_failed": 0,
+  "candidates": [],
+  "updated": [
+    {
+      "url": "https://www.city.tokoname.aichi.jp/",
+      "source": "常滑市",
+      "source_id": "tokoname",
+      "category": "",
+      "status": "updated",
+      "title": "常滑市",
+      "detected_keywords": [
+        "補助",
+        "多文化"
+      ],
+      "content_hash": "c0b8437223a61a43",
+      "previous_hash": "6e8d8bfd4eddb953",
+      "diff_summary": "Content changed since 2027-01-01"
+    },
+    {
+      "url": "https://www.city.obu.aichi.jp/",
+      "source": "大府市",
+      "source_id": "obu",
+      "category": "",
+      "status": "updated",
+      "title": "大府市公式ウェブサイト",
+      "detected_keywords": [
+        "助成",
+        "補助",
+        "支援"
+      ],
+      "content_hash": "c4e0f6a433594e9c",
+      "previous_hash": "edf9858ea0c48372",
+      "diff_summary": "Content changed since 2027-01-01"
+    },
+    {
+      "url": "https://www.city.tahara.aichi.jp/",
+      "source": "田原市",
+      "source_id": "tahara",
+      "category": "",
+      "status": "updated",
+      "title": "田原市ホームページ",
+      "detected_keywords": [
+        "支援"
+      ],
+      "content_hash": "64cc83162d3faf12",
+      "previous_hash": "0a0de0ad861766e1",
+      "diff_summary": "Content changed since 2027-01-01"
+    },
+    {
+      "url": "https://www.town.toei.aichi.jp/",
+      "source": "東栄町",
+      "source_id": "toei",
+      "category": "",
+      "status": "updated",
+      "title": "ホーム/東栄町",
+      "detected_keywords": [
+        "補助",
+        "支援",
+        "foreign"
+      ],
+      "content_hash": "d0b223511fd1f6c9",
+      "previous_hash": "39d17a40a7e86d8e",
+      "diff_summary": "Content changed since 2027-01-01"
+    }
+  ]
+}
